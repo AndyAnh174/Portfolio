@@ -1,0 +1,46 @@
+{
+  "name": "portfolio-blog",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "setup": "node scripts/setup.js",
+    "test:api": "node test-api.js",
+    "test:seo": "node test-seo.js"
+  },
+  "dependencies": {
+    "next": "14.0.4",
+    "react": "^18",
+    "react-dom": "^18",
+    "typescript": "^5",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "tailwindcss": "^3.3.0",
+    "postcss": "^8",
+    "autoprefixer": "^10.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "14.0.4",
+    "mongoose": "^8.0.3",
+    "next-auth": "^4.24.5",
+    "bcryptjs": "^2.4.3",
+    "@types/bcryptjs": "^2.4.6",
+    "cloudinary": "^1.41.0",
+    "react-hook-form": "^7.48.2",
+    "react-markdown": "^9.0.1",
+    "gray-matter": "^4.0.3",
+    "reading-time": "^1.5.0",
+    "lucide-react": "^0.294.0",
+    "next-themes": "^0.2.1",
+    "swagger-ui-react": "^5.10.5",
+    "swagger-jsdoc": "^6.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.10",
+    "@types/swagger-ui-react": "^4.18.3",
+    "@types/swagger-jsdoc": "^6.0.4"
+  }
+}
